@@ -1,0 +1,57 @@
+{
+  "home": "readme.md",
+  "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra",
+  "example": "a wall shelf for small parts",
+  "purpose": "Choose a pair of shelf brackets or a complete miniature shelf. Match the fixing style to the support.",
+  "caption": "The M3 mini shelf uses a printed deck between two side brackets. Small parts pots illustrate the available surface.",
+  "check": "Check the wall fixing access and the bracket spacing. The example does not establish a load rating.",
+  "verify": "Compare the shelf width with the inside span and check that countersunk join screws seat without protruding.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

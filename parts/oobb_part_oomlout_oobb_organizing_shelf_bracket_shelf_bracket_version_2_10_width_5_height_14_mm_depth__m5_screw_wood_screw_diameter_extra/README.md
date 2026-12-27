@@ -1,5 +1,9 @@
 # Underside 10 x 5 / 14 mm / M5 wood wall
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Picker](https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket) | [3MF](working.3mf) | [STL](3dpr.stl) | [OpenSCAD](3dpr.scad) | [Label](label_oomp.svg)
 
 ![Two views of Underside 10 x 5 / 14 mm / M5 wood wall](3dpr_presentation.png)

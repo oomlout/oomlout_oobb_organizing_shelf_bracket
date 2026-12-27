@@ -1,5 +1,9 @@
 # Underside 5 x 3 / 14 mm / M3 wall
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Picker](https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket) | [3MF](working.3mf) | [STL](3dpr.stl) | [OpenSCAD](3dpr.scad) | [Label](label_oomp.svg)
 
 ![Two views of Underside 5 x 3 / 14 mm / M3 wall](3dpr_presentation.png)

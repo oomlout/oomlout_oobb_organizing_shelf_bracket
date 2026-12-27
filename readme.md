@@ -1,5 +1,19 @@
 # OOBB shelf brackets
 
+<!-- workshop:start -->
+Choose a pair of shelf brackets or a complete miniature shelf. Match the fixing style to the support.
+
+[Example design](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/) · [Print project](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/working.3mf) · [Print layout](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/3dpr.stl) · [Offline guide](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a wall shelf for small parts](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The M3 mini shelf uses a printed deck between two side brackets. Small parts pots illustrate the available surface.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the wall fixing access and the bracket spacing. The example does not establish a load rating.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Print a complete mini shelf or choose one bracket for a separate board. Each design has its own print project, STL and OpenSCAD source.
 
 [![Mini shelf with rear mounting view](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/3dpr_presentation.png)](parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/)
