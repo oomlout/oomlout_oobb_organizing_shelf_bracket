@@ -1,7 +1,7 @@
 # Mini shelf / M5 wood wall
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_organizing_shelf_bracket/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m5_screw_wood_wall_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
