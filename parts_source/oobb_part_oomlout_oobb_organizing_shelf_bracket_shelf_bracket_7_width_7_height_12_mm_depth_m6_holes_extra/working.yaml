@@ -1,0 +1,53 @@
+assembly_details:
+  hardware: {}
+  steps: []
+classification: oobb
+color: shelf_bracket
+depth: 12
+description_extra: m6_holes_extra
+description_main: 7_width_7_height_12_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 7
+manufacturer: ''
+name: shelf_bracket
+oobb_details:
+  depth: 12
+  height: 7
+  kind: shelf_bracket
+  printed_pieces:
+  - design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_7_width_7_height_12_mm_depth_m6_holes_extra
+    index: 1
+    name: Original grid bracket 7 x 7 x 12 mm
+    plate: 1
+    quantity: 1
+    role: bracket
+    slot: 1
+    source: 3dpr
+  width: 7
+part_number: ''
+size: oomlout_oobb_organizing_shelf_bracket
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: oomlout_oobb_organizing_shelf_bracket
+taxonomy_4: shelf_bracket
+taxonomy_5: 7_width
+taxonomy_6: 7_height
+taxonomy_7: 12_mm_depth
+taxonomy_8: m6_holes_extra
+taxonomy_9: ''
+thickness: 12
+type: part
+width: 7

@@ -1,0 +1,101 @@
+assembly_details:
+  hardware:
+    bolt:
+      name: M3 x 16 countersunk
+      quantity: 4
+    nut:
+      name: M3 nut
+      quantity: 4
+    wall:
+      name: M3 fixing (example)
+      quantity: 4
+  steps:
+  - action: Face the slots up. Slide four M3 nuts in from above. Align each nut with
+      the screw hole in the edge.
+    add:
+    - shelf
+    - nut
+    title: Load the shelf
+  - action: Hold the back edges flush. Put the two upright lips outside the shelf.
+      Both diagonal braces go below it.
+    add:
+    - left
+    - right
+    title: Fit the two lips
+  - action: Start all four M3 x 16 screws from the sides. Check thread engagement
+      on both ends. Stop if a nut moves or a screw bottoms out.
+    add:
+    - bolt
+    title: Join the shelf
+  - action: Mark both rear rails on the support. Check their spacing and the head
+      seats. Select fixings for your support. No load rating is established.
+    add:
+    - wall
+    title: Check the back
+classification: oobb
+color: mini_shelf
+depth: 18
+description_extra: m3_wall_extra
+description_main: 5_width_7_height_18_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 7
+manufacturer: ''
+name: mini_shelf
+oobb_details:
+  depth: 18
+  height: 7
+  kind: mini_shelf
+  printed_pieces:
+  - design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+    index: 1
+    name: Left bracket
+    plate: 1
+    quantity: 1
+    role: left
+    slot: 1
+    source: part_1/3dpr
+  - design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_right_side_18_mm_depth_shelf_m3_screw_diameter_extra
+    index: 2
+    name: Right bracket
+    plate: 1
+    quantity: 1
+    role: right
+    slot: 1
+    source: part_2/3dpr
+  - design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_version_2_5_width_7_height_18_mm_depth
+    index: 3
+    name: Printed shelf
+    plate: 1
+    quantity: 1
+    role: shelf
+    slot: 1
+    source: part_3/3dpr
+  wall: m3
+  width: 5
+part_number: ''
+size: oomlout_oobb_organizing_shelf_bracket
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: oomlout_oobb_organizing_shelf_bracket
+taxonomy_4: mini_shelf
+taxonomy_5: 5_width
+taxonomy_6: 7_height
+taxonomy_7: 18_mm_depth
+taxonomy_8: m3_wall_extra
+taxonomy_9: ''
+thickness: 18
+type: part
+width: 5

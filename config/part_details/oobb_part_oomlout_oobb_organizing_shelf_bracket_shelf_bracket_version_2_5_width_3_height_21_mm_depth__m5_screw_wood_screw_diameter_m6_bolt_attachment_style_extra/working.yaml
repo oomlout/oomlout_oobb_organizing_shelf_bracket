@@ -1,0 +1,12 @@
+kind: shelf_bracket_version_2
+width: 5
+height: 3
+depth: 21
+wall: m5_screw_wood
+mount: m6
+printed_pieces:
+- index: 1
+  role: bracket
+  quantity: 1
+  plate: 1
+  slot: 1

@@ -1,0 +1,55 @@
+assembly_details:
+  hardware: {}
+  steps: []
+classification: oobb
+color: shelf_bracket_version_2
+depth: 14
+description_extra: attach_right_side_18_mm_depth_shelf_m3_screw_diameter_extra
+description_main: 10_width_5_height_14_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 5
+manufacturer: ''
+name: shelf_bracket_version_2
+oobb_details:
+  depth: 14
+  height: 5
+  kind: shelf_bracket_version_2
+  mount: right
+  printed_pieces:
+  - design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_10_width_5_height_14_mm_depth_attach_right_side_18_mm_depth_shelf_m3_screw_diameter_extra
+    index: 1
+    name: Right edge 10 x 5 / 14 mm / M3 wall
+    plate: 1
+    quantity: 1
+    role: bracket
+    slot: 1
+    source: 3dpr
+  wall: m3
+  width: 10
+part_number: ''
+size: oomlout_oobb_organizing_shelf_bracket
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: oomlout_oobb_organizing_shelf_bracket
+taxonomy_4: shelf_bracket_version_2
+taxonomy_5: 10_width
+taxonomy_6: 5_height
+taxonomy_7: 14_mm_depth
+taxonomy_8: attach_right_side_18_mm_depth_shelf_m3_screw_diameter_extra
+taxonomy_9: ''
+thickness: 14
+type: part
+width: 10

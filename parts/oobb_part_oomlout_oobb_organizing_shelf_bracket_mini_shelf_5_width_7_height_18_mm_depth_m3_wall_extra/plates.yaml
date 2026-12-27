@@ -1,0 +1,63 @@
+project: Mini shelf / M3 wall
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 6a667a8d102b78a839f31ed93b0a4a4c047ecc2660041d19e916d5a142a36265
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra
+    name: Mini shelf / M3 wall
+    source_stls:
+    - parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_1/3dpr.stl
+    - parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_2/3dpr.stl
+    - parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_3/3dpr.stl
+    source_sha256:
+    - 368be0b89942f00f7b01632a002aab243a1324bcca8703e3cab968f074e9589a
+    - b03a1ce97b0926483cf6675ebc12a41abd1ecac2b36d868233f60e163f590f0b
+    - 92e3bd133a070bbb06bd3efbc14eebf535b49028cde675214a9377ba2ce95db3
+    objects:
+    - name: Left bracket
+      filament: 1
+    - name: Right bracket
+      filament: 1
+    - name: Printed shelf
+      filament: 1
+    printed_pieces: 3
+    notes: Both lips face the bed. The four nut slots open upwards.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 6a667a8d102b78a839f31ed93b0a4a4c047ecc2660041d19e916d5a142a36265
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2434423
+    warnings: ''
+    pause_after_mm: []

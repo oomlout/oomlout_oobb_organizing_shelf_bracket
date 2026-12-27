@@ -1,0 +1,19 @@
+parent: oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra
+index: 1
+role: left
+name: Left bracket
+folder: part_1
+step: 2
+links:
+  a: https://oom.lt/a/5vvhnx_1
+  bip: https://oom.lt/bip/nothing_rally_wall_endorse_1
+  md5: https://oom.lt/md5/96d62b_1
+  oomp: https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print all three pieces in the supplied orientation. Put both outer lips on
+  the bed and keep the four nut slots facing up.
+png_sha256: 774ffb3688b7ec450972ccad3b9cc84da2ef8c87cda42b6e781840e2775c5239
+stl_sha256: 368be0b89942f00f7b01632a002aab243a1324bcca8703e3cab968f074e9589a
+scad_sha256: 7dd8485ecd900f97f5cc81bc4075b4cc2b9e037ab54436de6102a97c90469de7

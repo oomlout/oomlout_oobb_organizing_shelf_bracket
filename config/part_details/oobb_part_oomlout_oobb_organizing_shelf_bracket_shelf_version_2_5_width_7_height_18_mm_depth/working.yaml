@@ -1,0 +1,10 @@
+kind: shelf_version_2
+width: 5
+height: 7
+depth: 18
+printed_pieces:
+- index: 1
+  role: shelf
+  quantity: 1
+  plate: 1
+  slot: 1

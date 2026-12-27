@@ -1,0 +1,238 @@
+assembly_details:
+    hardware: {}
+    steps: []
+bip_39_2_word_array:
+- limit
+- way
+bip_39_2_word_no_space: limitway
+bip_39_2_word_space: limit way
+bip_39_2_word_underscore: limit_way
+bip_39_3_word_array:
+- limit
+- way
+- school
+bip_39_3_word_no_space: limitwayschool
+bip_39_3_word_space: limit way school
+bip_39_3_word_underscore: limit_way_school
+bip_39_4_word_array:
+- limit
+- way
+- school
+- else
+bip_39_4_word_no_space: limitwayschoolelse
+bip_39_4_word_space: limit way school else
+bip_39_4_word_underscore: limit_way_school_else
+bip_39_full_array:
+- limit
+- way
+- school
+- else
+- turkey
+- winter
+- violin
+- snake
+- exit
+- client
+- erase
+- tower
+bip_39_full_no_space: limitwayschoolelseturkeywinterviolinsnakeexitclienterasetower
+bip_39_full_space: limit way school else turkey winter violin snake exit client erase
+    tower
+bip_39_full_underscore: limit_way_school_else_turkey_winter_violin_snake_exit_client_erase_tower
+classification: oobb
+color: shelf_bracket_version_2
+depth: 14
+description_extra: _m3_screw_diameter_m6_bolt_attachment_style_extra
+description_main: 11_width_5_height_14_mm_depth
+directory: parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 5
+id: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+id_no_class: part_oomlout_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+id_no_size: oomlout_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+id_no_type: oomlout_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+link_github: https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+link_main: https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+link_redirect: https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+manufacturer: ''
+md5: 81ff0303241eabf83d16694fe55931f3
+md5_10: 81ff030324
+md5_10_upper: 81FF030324
+md5_5: 81ff0
+md5_5_upper: 81FF0
+md5_6: 81ff03
+md5_6_alpha: 52lmrr
+md5_6_alpha_legacy: 52lmr
+md5_6_alpha_upper: 52LMRR
+md5_6_upper: 81FF03
+name: Oobb Part Oomlout Oobb Organizing Shelf Bracket Shelf Bracket Version 2 11 Width
+    5 Height 14 Mm Depth  M3 Screw Diameter M6 Bolt Attachment Style Extra
+name_no_class: Part Oomlout Organizing Shelf Bracket Shelf Bracket Version 2 11 Width
+    5 Height 14 Mm Depth  M3 Screw Diameter M6 Bolt Attachment Style Extra
+name_no_size: Oomlout Organizing Shelf Bracket Shelf Bracket Version 2 11 Width 5
+    Height 14 Mm Depth  M3 Screw Diameter M6 Bolt Attachment Style Extra
+name_no_type: Oomlout Organizing Shelf Bracket Shelf Bracket Version 2 11 Width 5
+    Height 14 Mm Depth  M3 Screw Diameter M6 Bolt Attachment Style Extra
+name_proper: M6 rail 11 x 5 / 14 mm / M3 wall
+name_space: oobb part oomlout oobb organizing shelf bracket shelf bracket version
+    2 11 width 5 height 14 mm depth  m3 screw diameter m6 bolt attachment style extra
+name_upper: OOBB PART OOMLOUT OOBB ORGANIZING SHELF BRACKET SHELF BRACKET VERSION
+    2 11 WIDTH 5 HEIGHT 14 MM DEPTH  M3 SCREW DIAMETER M6 BOLT ATTACHMENT STYLE EXTRA
+oobb_details:
+    depth: 14
+    height: 5
+    kind: shelf_bracket_version_2
+    mount: m6
+    printed_pieces:
+    -   design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+        index: 1
+        name: M6 rail 11 x 5 / 14 mm / M3 wall
+        plate: 1
+        quantity: 1
+        role: bracket
+        slot: 1
+        source: 3dpr
+    wall: m3
+    width: 11
+oomp_key: oomp_oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_11_width_5_height_14_mm_depth__m3_screw_diameter_m6_bolt_attachment_style_extra
+part_number: ''
+project_name: oomlout_oobb_organizing_shelf_bracket
+size: oomlout_oobb_organizing_shelf_bracket
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: oomlout_oobb_organizing_shelf_bracket
+taxonomy_3_capital: Oomlout Oobb Organizing Shelf Bracket
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: oo
+taxonomy_3_length_3: oom
+taxonomy_3_length_4: ooml
+taxonomy_3_length_5: oomlo
+taxonomy_3_upper: OOMLOUT_OOBB_ORGANIZING_SHELF_BRACKET
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OO
+taxonomy_3_upper_length_3: OOM
+taxonomy_3_upper_length_4: OOML
+taxonomy_3_upper_length_5: OOMLO
+taxonomy_4: shelf_bracket_version_2
+taxonomy_4_capital: Shelf Bracket Version 2
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sh
+taxonomy_4_length_3: she
+taxonomy_4_length_4: shel
+taxonomy_4_length_5: shelf
+taxonomy_4_upper: SHELF_BRACKET_VERSION_2
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SH
+taxonomy_4_upper_length_3: SHE
+taxonomy_4_upper_length_4: SHEL
+taxonomy_4_upper_length_5: SHELF
+taxonomy_5: 11_width
+taxonomy_5_capital: 11 Width
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '11'
+taxonomy_5_length_3: '11_'
+taxonomy_5_length_4: 11_w
+taxonomy_5_length_5: 11_wi
+taxonomy_5_upper: 11_WIDTH
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '11'
+taxonomy_5_upper_length_3: '11_'
+taxonomy_5_upper_length_4: 11_W
+taxonomy_5_upper_length_5: 11_WI
+taxonomy_6: 5_height
+taxonomy_6_capital: 5 Height
+taxonomy_6_first_letter: '5'
+taxonomy_6_first_letter_upper: '5'
+taxonomy_6_length_1: '5'
+taxonomy_6_length_2: '5_'
+taxonomy_6_length_3: 5_h
+taxonomy_6_length_4: 5_he
+taxonomy_6_length_5: 5_hei
+taxonomy_6_upper: 5_HEIGHT
+taxonomy_6_upper_length_1: '5'
+taxonomy_6_upper_length_2: '5_'
+taxonomy_6_upper_length_3: 5_H
+taxonomy_6_upper_length_4: 5_HE
+taxonomy_6_upper_length_5: 5_HEI
+taxonomy_7: 14_mm_depth
+taxonomy_7_capital: 14 mm Depth
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '14'
+taxonomy_7_length_3: '14_'
+taxonomy_7_length_4: 14_m
+taxonomy_7_length_5: 14_mm
+taxonomy_7_upper: 14_MM_DEPTH
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '14'
+taxonomy_7_upper_length_3: '14_'
+taxonomy_7_upper_length_4: 14_M
+taxonomy_7_upper_length_5: 14_MM
+taxonomy_8: _m3_screw_diameter_m6_bolt_attachment_style_extra
+taxonomy_8_capital: ' M3 Screw Diameter M6 Bolt Attachment Style Extra'
+taxonomy_8_first_letter: _
+taxonomy_8_first_letter_upper: _
+taxonomy_8_length_1: _
+taxonomy_8_length_2: _m
+taxonomy_8_length_3: _m3
+taxonomy_8_length_4: _m3_
+taxonomy_8_length_5: _m3_s
+taxonomy_8_upper: _M3_SCREW_DIAMETER_M6_BOLT_ATTACHMENT_STYLE_EXTRA
+taxonomy_8_upper_length_1: _
+taxonomy_8_upper_length_2: _M
+taxonomy_8_upper_length_3: _M3
+taxonomy_8_upper_length_4: _M3_
+taxonomy_8_upper_length_5: _M3_S
+taxonomy_9: ''
+thickness: 14
+type: part
+url_chat: ''
+width: 11

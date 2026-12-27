@@ -1,0 +1,20 @@
+{
+  "nut": {
+    "id": "hardware_nut_m3",
+    "md5": "632d2f1cf592d38bafebf6dcced02499",
+    "md5_6_alpha": "3vb5bz",
+    "short_url": "https://oom.lt/a/3vb5bz",
+    "bip_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+    "record_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f"
+  },
+  "bolt": {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+    "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+    "md5_6_alpha": "5j422v",
+    "short_url": "https://oom.lt/a/5j422v",
+    "bip_url": "https://oom.lt/bip/miss_across_retreat_loyal",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+    "record_sha": "d814f0034cebc4fb5dfed91724c824aa4c0ff7eb"
+  }
+}

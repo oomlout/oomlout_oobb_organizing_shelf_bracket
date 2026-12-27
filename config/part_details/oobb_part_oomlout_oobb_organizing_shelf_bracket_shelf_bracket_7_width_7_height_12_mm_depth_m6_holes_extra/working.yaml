@@ -1,0 +1,10 @@
+kind: shelf_bracket
+width: 7
+height: 7
+depth: 12
+printed_pieces:
+- index: 1
+  role: bracket
+  quantity: 1
+  plate: 1
+  slot: 1

@@ -1,3 +1,9 @@
+"""Legacy geometry reference. The CLI runs the modular build."""
+if __name__=="__main__":
+    from action_make_all import cli
+    cli()
+    raise SystemExit(0)
+
 import copy
 import opsc
 import oobb
@@ -5,7 +11,8 @@ import oobb_base
 import scad_help
 
 def main(**kwargs):
-    make_scad(**kwargs)
+    from working_scad import main as generate
+    generate(**kwargs)
 
 def make_scad(**kwargs):
     parts = []
@@ -1125,10 +1132,3 @@ def make_scad_generic(part):
     working_yaml = "working.yaml"
     with open(working_yaml, 'w') as file:
         yaml.dump(kwargs, file)
-    
-
-
-if __name__ == '__main__':
-    kwargs = {}
-    kwargs["save_type"] = "none"
-    main(**kwargs)

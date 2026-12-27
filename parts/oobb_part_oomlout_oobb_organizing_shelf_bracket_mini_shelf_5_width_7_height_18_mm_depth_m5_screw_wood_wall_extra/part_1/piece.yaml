@@ -1,0 +1,19 @@
+parent: oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m5_screw_wood_wall_extra
+index: 1
+role: left
+name: Left bracket
+folder: part_1
+step: 2
+links:
+  a: https://oom.lt/a/3ur0xk_1
+  bip: https://oom.lt/bip/glare_dentist_feed_super_1
+  md5: https://oom.lt/md5/62c751_1
+  oomp: https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m5_screw_wood_wall_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print all three pieces in the supplied orientation. Put both outer lips on
+  the bed and keep the four nut slots facing up.
+png_sha256: 8477aec1accf0f510bdbd8778ace7d7537ec78e22dd242074004443d51941a4e
+stl_sha256: 7acfa668b1ba71f0c0a233fef40aa13b76ab7d7d48190bfefebe93dcce2f2f4f
+scad_sha256: 70c7a41491b7448d6221490ae22a2be1616cd8ce8cc386c892152e5fa3045834

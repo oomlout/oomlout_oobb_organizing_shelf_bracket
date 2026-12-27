@@ -1,0 +1,419 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "left": {
+      "key": "left",
+      "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_1",
+      "name": "Left bracket",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "5vvhnx_1",
+      "short_url": "https://oom.lt/a/5vvhnx_1",
+      "short_label": "oom.lt/a/5vvhnx_1",
+      "links": {
+        "a": "https://oom.lt/a/5vvhnx_1",
+        "bip": "https://oom.lt/bip/nothing_rally_wall_endorse_1",
+        "md5": "https://oom.lt/md5/96d62b_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_1",
+      "md5": "96d62bdaa4e1aba60d601cd5f473b5c3",
+      "plate": 1,
+      "step": 2,
+      "bip_url": "https://oom.lt/bip/nothing_rally_wall_endorse_1",
+      "md5_url": "https://oom.lt/md5/96d62b_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_1"
+    },
+    "right": {
+      "key": "right",
+      "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_2",
+      "name": "Right bracket",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "5vvhnx_2",
+      "short_url": "https://oom.lt/a/5vvhnx_2",
+      "short_label": "oom.lt/a/5vvhnx_2",
+      "links": {
+        "a": "https://oom.lt/a/5vvhnx_2",
+        "bip": "https://oom.lt/bip/nothing_rally_wall_endorse_2",
+        "md5": "https://oom.lt/md5/96d62b_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_2",
+      "md5": "96d62bdaa4e1aba60d601cd5f473b5c3",
+      "plate": 1,
+      "step": 2,
+      "bip_url": "https://oom.lt/bip/nothing_rally_wall_endorse_2",
+      "md5_url": "https://oom.lt/md5/96d62b_2",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_2"
+    },
+    "shelf": {
+      "key": "shelf",
+      "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_3",
+      "name": "Printed shelf",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "5vvhnx_3",
+      "short_url": "https://oom.lt/a/5vvhnx_3",
+      "short_label": "oom.lt/a/5vvhnx_3",
+      "links": {
+        "a": "https://oom.lt/a/5vvhnx_3",
+        "bip": "https://oom.lt/bip/nothing_rally_wall_endorse_3",
+        "md5": "https://oom.lt/md5/96d62b_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_3",
+      "md5": "96d62bdaa4e1aba60d601cd5f473b5c3",
+      "plate": 1,
+      "step": 1,
+      "bip_url": "https://oom.lt/bip/nothing_rally_wall_endorse_3",
+      "md5_url": "https://oom.lt/md5/96d62b_3",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_3"
+    },
+    "bolt": {
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+      "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+      "md5_6_alpha": "5j422v",
+      "short_url": "https://oom.lt/a/5j422v",
+      "bip_url": "https://oom.lt/bip/miss_across_retreat_loyal",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+      "record_sha": "d814f0034cebc4fb5dfed91724c824aa4c0ff7eb",
+      "key": "bolt",
+      "name": "M3 x 16 countersunk",
+      "quantity": 4,
+      "short_label": "oom.lt/a/5j422v",
+      "step": 3
+    },
+    "nut": {
+      "id": "hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "bip_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "record_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+      "key": "nut",
+      "name": "M3 nut",
+      "quantity": 4,
+      "short_label": "oom.lt/a/3vb5bz",
+      "step": 1
+    },
+    "wall": {
+      "id": "wall",
+      "key": "wall",
+      "name": "M3 fixing (example)",
+      "quantity": 4,
+      "step": 4
+    }
+  },
+  "steps": [
+    {
+      "action": "Face the slots up. Slide four M3 nuts in from above. Align each nut with the screw hole in the edge.",
+      "add": [
+        "shelf",
+        "nut"
+      ],
+      "title": "Load the shelf",
+      "key": "step_01",
+      "number": 1,
+      "loose_parts": {
+        "shelf": 1,
+        "nut": 4
+      }
+    },
+    {
+      "action": "Hold the back edges flush. Put the two upright lips outside the shelf. Both diagonal braces go below it.",
+      "add": [
+        "left",
+        "right"
+      ],
+      "title": "Fit the two lips",
+      "key": "step_02",
+      "number": 2,
+      "loose_parts": {
+        "left": 1,
+        "right": 1
+      }
+    },
+    {
+      "action": "Start all four M3 x 16 screws from the sides. Check thread engagement on both ends. Stop if a nut moves or a screw bottoms out.",
+      "add": [
+        "bolt"
+      ],
+      "title": "Join the shelf",
+      "key": "step_03",
+      "number": 3,
+      "loose_parts": {
+        "bolt": 4
+      }
+    },
+    {
+      "action": "Mark both rear rails on the support. Check their spacing and the head seats. Select fixings for your support. No load rating is established.",
+      "add": [
+        "wall"
+      ],
+      "title": "Check the back",
+      "key": "step_04",
+      "number": 4,
+      "loose_parts": {
+        "wall": 4
+      }
+    }
+  ],
+  "printed_keys": [
+    "left",
+    "right",
+    "shelf"
+  ],
+  "configuration_title": "Mini shelf / M3 wall",
+  "physical_item_count": 15,
+  "book": {
+    "cover_title": "Mini shelf",
+    "cover_subtitle": "Mini shelf / M3 wall",
+    "logo_svg": "source_file/oomlout_logo_unshaded_original.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket",
+    "project_name": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra",
+    "details_title": "Fit the shelf between the lips",
+    "details": [
+      "Print all three pieces in the supplied orientation. Put both outer lips on the bed and keep the four nut slots facing up.",
+      "The printed top is 104 mm across, 74 mm front to back and 18 mm thick. No separate board is needed.",
+      "1. Face the slots up. Slide four M3 nuts in from above. Align each nut with the screw hole in the edge.",
+      "2. Hold the back edges flush. Put the two upright lips outside the shelf. Both diagonal braces go below it.",
+      "3. Start all four M3 x 16 screws from the sides. Check thread engagement on both ends. Stop if a nut moves or a screw bottoms out.",
+      "4. Mark both rear rails on the support. Check their spacing and the head seats. Select fixings for your support. No load rating is established.",
+      "Wall holes are 96 mm apart across the back, with a 15 mm vertical pitch. Allow 14 mm through the bracket before the support.",
+      "AI-generated CAD illustrations. Physical fit and load capacity are untested."
+    ],
+    "parts_title": "Parts",
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "rear_caption": "Rear rails and fixing positions",
+    "front_caption": "Top view with four nuts seated",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "intersections_mm3": {
+    "left/right": 0,
+    "left/shelf": 5.760133111228545e-12,
+    "left/nut": 0,
+    "left/bolt": 0,
+    "left/wall": 0,
+    "right/shelf": 8.791782117138306e-12,
+    "right/nut": 0,
+    "right/bolt": 0,
+    "right/wall": 0,
+    "shelf/nut": 0,
+    "shelf/bolt": 0,
+    "shelf/wall": 0,
+    "nut/bolt": 0,
+    "nut/wall": 0,
+    "bolt/wall": 0,
+    "nut insertion 1": 0,
+    "nut insertion 2": 0,
+    "nut insertion 3": 0,
+    "nut insertion 4": 0,
+    "nut insertion 5": 0,
+    "nut insertion 6": 0,
+    "nut insertion 7": 0,
+    "nut insertion 8": 0,
+    "nut insertion 9": 0,
+    "nut insertion 10": 0,
+    "nut insertion 11": 0,
+    "nut insertion 12": 0
+  },
+  "source_sha256": {
+    "3dpr.stl": "7be6d7fa9eaa4e67d7f86722dbb2a96e3c4b8f18bfc314a03c0798a25f593654",
+    "part_1/3dpr.stl": "368be0b89942f00f7b01632a002aab243a1324bcca8703e3cab968f074e9589a",
+    "part_2/3dpr.stl": "b03a1ce97b0926483cf6675ebc12a41abd1ecac2b36d868233f60e163f590f0b",
+    "part_3/3dpr.stl": "92e3bd133a070bbb06bd3efbc14eebf535b49028cde675214a9377ba2ce95db3",
+    "working.3mf": "6a667a8d102b78a839f31ed93b0a4a4c047ecc2660041d19e916d5a142a36265"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "left",
+        "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_1",
+        "name": "Left bracket",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "5vvhnx_1",
+        "short_url": "https://oom.lt/a/5vvhnx_1",
+        "short_label": "oom.lt/a/5vvhnx_1",
+        "links": {
+          "a": "https://oom.lt/a/5vvhnx_1",
+          "bip": "https://oom.lt/bip/nothing_rally_wall_endorse_1",
+          "md5": "https://oom.lt/md5/96d62b_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_1",
+        "md5": "96d62bdaa4e1aba60d601cd5f473b5c3",
+        "plate": 1,
+        "step": 2,
+        "bip_url": "https://oom.lt/bip/nothing_rally_wall_endorse_1",
+        "md5_url": "https://oom.lt/md5/96d62b_1",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_1"
+      },
+      {
+        "key": "right",
+        "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_2",
+        "name": "Right bracket",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "5vvhnx_2",
+        "short_url": "https://oom.lt/a/5vvhnx_2",
+        "short_label": "oom.lt/a/5vvhnx_2",
+        "links": {
+          "a": "https://oom.lt/a/5vvhnx_2",
+          "bip": "https://oom.lt/bip/nothing_rally_wall_endorse_2",
+          "md5": "https://oom.lt/md5/96d62b_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_2",
+        "md5": "96d62bdaa4e1aba60d601cd5f473b5c3",
+        "plate": 1,
+        "step": 2,
+        "bip_url": "https://oom.lt/bip/nothing_rally_wall_endorse_2",
+        "md5_url": "https://oom.lt/md5/96d62b_2",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_2"
+      },
+      {
+        "key": "shelf",
+        "id": "oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_3",
+        "name": "Printed shelf",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "5vvhnx_3",
+        "short_url": "https://oom.lt/a/5vvhnx_3",
+        "short_label": "oom.lt/a/5vvhnx_3",
+        "links": {
+          "a": "https://oom.lt/a/5vvhnx_3",
+          "bip": "https://oom.lt/bip/nothing_rally_wall_endorse_3",
+          "md5": "https://oom.lt/md5/96d62b_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra/part_3",
+        "md5": "96d62bdaa4e1aba60d601cd5f473b5c3",
+        "plate": 1,
+        "step": 1,
+        "bip_url": "https://oom.lt/bip/nothing_rally_wall_endorse_3",
+        "md5_url": "https://oom.lt/md5/96d62b_3",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_3"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+        "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+        "md5_6_alpha": "5j422v",
+        "short_url": "https://oom.lt/a/5j422v",
+        "bip_url": "https://oom.lt/bip/miss_across_retreat_loyal",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+        "record_sha": "d814f0034cebc4fb5dfed91724c824aa4c0ff7eb",
+        "key": "bolt",
+        "name": "M3 x 16 countersunk",
+        "quantity": 4,
+        "short_label": "oom.lt/a/5j422v",
+        "step": 3
+      },
+      {
+        "id": "hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "bip_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "record_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+        "key": "nut",
+        "name": "M3 nut",
+        "quantity": 4,
+        "short_label": "oom.lt/a/3vb5bz",
+        "step": 1
+      },
+      {
+        "id": "wall",
+        "key": "wall",
+        "name": "M3 fixing (example)",
+        "quantity": 4,
+        "step": 4
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 3
+}

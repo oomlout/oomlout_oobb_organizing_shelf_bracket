@@ -1,0 +1,19 @@
+parent: oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m5_screw_wood_wall_extra
+index: 3
+role: shelf
+name: Printed shelf
+folder: part_3
+step: 1
+links:
+  a: https://oom.lt/a/3ur0xk_3
+  bip: https://oom.lt/bip/glare_dentist_feed_super_3
+  md5: https://oom.lt/md5/62c751_3
+  oomp: https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m5_screw_wood_wall_extra_3
+quantity: 1
+plate: 1
+filament: 1
+usage: Print all three pieces in the supplied orientation. Put both outer lips on
+  the bed and keep the four nut slots facing up.
+png_sha256: c28f2ced7be2eecc21620c7f2f3b7c63dea8d4bf556f289c4cf02c94271f7623
+stl_sha256: 92e3bd133a070bbb06bd3efbc14eebf535b49028cde675214a9377ba2ce95db3
+scad_sha256: 37c4fa373fb97ced1311925e3a857097336de48812cb68bc3183ebd06d219874

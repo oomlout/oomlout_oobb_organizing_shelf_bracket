@@ -1,0 +1,240 @@
+assembly_details:
+    hardware: {}
+    steps: []
+bip_39_2_word_array:
+- narrow
+- abstract
+bip_39_2_word_no_space: narrowabstract
+bip_39_2_word_space: narrow abstract
+bip_39_2_word_underscore: narrow_abstract
+bip_39_3_word_array:
+- narrow
+- abstract
+- icon
+bip_39_3_word_no_space: narrowabstracticon
+bip_39_3_word_space: narrow abstract icon
+bip_39_3_word_underscore: narrow_abstract_icon
+bip_39_4_word_array:
+- narrow
+- abstract
+- icon
+- wheel
+bip_39_4_word_no_space: narrowabstracticonwheel
+bip_39_4_word_space: narrow abstract icon wheel
+bip_39_4_word_underscore: narrow_abstract_icon_wheel
+bip_39_full_array:
+- narrow
+- abstract
+- icon
+- wheel
+- describe
+- donate
+- life
+- affair
+- chase
+- come
+- hazard
+- symbol
+bip_39_full_no_space: narrowabstracticonwheeldescribedonatelifeaffairchasecomehazardsymbol
+bip_39_full_space: narrow abstract icon wheel describe donate life affair chase come
+    hazard symbol
+bip_39_full_underscore: narrow_abstract_icon_wheel_describe_donate_life_affair_chase_come_hazard_symbol
+classification: oobb
+color: shelf_bracket_version_2
+depth: 14
+description_extra: attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+description_main: 5_width_3_height_14_mm_depth
+directory: parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 3
+id: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+id_no_class: part_oomlout_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+id_no_size: oomlout_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+id_no_type: oomlout_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+link_github: https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+link_main: https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+link_redirect: https://github.com/oomlout/oomlout_oobb_organizing_shelf_bracket/tree/main/parts/oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+manufacturer: ''
+md5: 93001dc17d03b88220502226a5c1a7ee
+md5_10: 93001dc17d
+md5_10_upper: 93001DC17D
+md5_5: '93001'
+md5_5_upper: '93001'
+md5_6: 93001d
+md5_6_alpha: 5qhi5u
+md5_6_alpha_legacy: 5qhi5
+md5_6_alpha_upper: 5QHI5U
+md5_6_upper: 93001D
+name: Oobb Part Oomlout Oobb Organizing Shelf Bracket Shelf Bracket Version 2 5 Width
+    3 Height 14 Mm Depth Attach Left Side 18 Mm Depth Shelf M3 Screw Diameter Extra
+name_no_class: Part Oomlout Organizing Shelf Bracket Shelf Bracket Version 2 5 Width
+    3 Height 14 Mm Depth Attach Left Side 18 Mm Depth Shelf M3 Screw Diameter Extra
+name_no_size: Oomlout Organizing Shelf Bracket Shelf Bracket Version 2 5 Width 3 Height
+    14 Mm Depth Attach Left Side 18 Mm Depth Shelf M3 Screw Diameter Extra
+name_no_type: Oomlout Organizing Shelf Bracket Shelf Bracket Version 2 5 Width 3 Height
+    14 Mm Depth Attach Left Side 18 Mm Depth Shelf M3 Screw Diameter Extra
+name_proper: Left edge 5 x 3 / 14 mm / M3 wall
+name_space: oobb part oomlout oobb organizing shelf bracket shelf bracket version
+    2 5 width 3 height 14 mm depth attach left side 18 mm depth shelf m3 screw diameter
+    extra
+name_upper: OOBB PART OOMLOUT OOBB ORGANIZING SHELF BRACKET SHELF BRACKET VERSION
+    2 5 WIDTH 3 HEIGHT 14 MM DEPTH ATTACH LEFT SIDE 18 MM DEPTH SHELF M3 SCREW DIAMETER
+    EXTRA
+oobb_details:
+    depth: 14
+    height: 3
+    kind: shelf_bracket_version_2
+    mount: left
+    printed_pieces:
+    -   design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+        index: 1
+        name: Left edge 5 x 3 / 14 mm / M3 wall
+        plate: 1
+        quantity: 1
+        role: bracket
+        slot: 1
+        source: 3dpr
+    wall: m3
+    width: 5
+oomp_key: oomp_oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_14_mm_depth_attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+part_number: ''
+project_name: oomlout_oobb_organizing_shelf_bracket
+size: oomlout_oobb_organizing_shelf_bracket
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: oomlout_oobb_organizing_shelf_bracket
+taxonomy_3_capital: Oomlout Oobb Organizing Shelf Bracket
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: oo
+taxonomy_3_length_3: oom
+taxonomy_3_length_4: ooml
+taxonomy_3_length_5: oomlo
+taxonomy_3_upper: OOMLOUT_OOBB_ORGANIZING_SHELF_BRACKET
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OO
+taxonomy_3_upper_length_3: OOM
+taxonomy_3_upper_length_4: OOML
+taxonomy_3_upper_length_5: OOMLO
+taxonomy_4: shelf_bracket_version_2
+taxonomy_4_capital: Shelf Bracket Version 2
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sh
+taxonomy_4_length_3: she
+taxonomy_4_length_4: shel
+taxonomy_4_length_5: shelf
+taxonomy_4_upper: SHELF_BRACKET_VERSION_2
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SH
+taxonomy_4_upper_length_3: SHE
+taxonomy_4_upper_length_4: SHEL
+taxonomy_4_upper_length_5: SHELF
+taxonomy_5: 5_width
+taxonomy_5_capital: 5 Width
+taxonomy_5_first_letter: '5'
+taxonomy_5_first_letter_upper: '5'
+taxonomy_5_length_1: '5'
+taxonomy_5_length_2: '5_'
+taxonomy_5_length_3: 5_w
+taxonomy_5_length_4: 5_wi
+taxonomy_5_length_5: 5_wid
+taxonomy_5_upper: 5_WIDTH
+taxonomy_5_upper_length_1: '5'
+taxonomy_5_upper_length_2: '5_'
+taxonomy_5_upper_length_3: 5_W
+taxonomy_5_upper_length_4: 5_WI
+taxonomy_5_upper_length_5: 5_WID
+taxonomy_6: 3_height
+taxonomy_6_capital: 3 Height
+taxonomy_6_first_letter: '3'
+taxonomy_6_first_letter_upper: '3'
+taxonomy_6_length_1: '3'
+taxonomy_6_length_2: '3_'
+taxonomy_6_length_3: 3_h
+taxonomy_6_length_4: 3_he
+taxonomy_6_length_5: 3_hei
+taxonomy_6_upper: 3_HEIGHT
+taxonomy_6_upper_length_1: '3'
+taxonomy_6_upper_length_2: '3_'
+taxonomy_6_upper_length_3: 3_H
+taxonomy_6_upper_length_4: 3_HE
+taxonomy_6_upper_length_5: 3_HEI
+taxonomy_7: 14_mm_depth
+taxonomy_7_capital: 14 mm Depth
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '14'
+taxonomy_7_length_3: '14_'
+taxonomy_7_length_4: 14_m
+taxonomy_7_length_5: 14_mm
+taxonomy_7_upper: 14_MM_DEPTH
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '14'
+taxonomy_7_upper_length_3: '14_'
+taxonomy_7_upper_length_4: 14_M
+taxonomy_7_upper_length_5: 14_MM
+taxonomy_8: attach_left_side_18_mm_depth_shelf_m3_screw_diameter_extra
+taxonomy_8_capital: Attach Left Side 18 mm Depth Shelf M3 Screw Diameter Extra
+taxonomy_8_first_letter: a
+taxonomy_8_first_letter_upper: A
+taxonomy_8_length_1: a
+taxonomy_8_length_2: at
+taxonomy_8_length_3: att
+taxonomy_8_length_4: atta
+taxonomy_8_length_5: attac
+taxonomy_8_upper: ATTACH_LEFT_SIDE_18_MM_DEPTH_SHELF_M3_SCREW_DIAMETER_EXTRA
+taxonomy_8_upper_length_1: A
+taxonomy_8_upper_length_2: AT
+taxonomy_8_upper_length_3: ATT
+taxonomy_8_upper_length_4: ATTA
+taxonomy_8_upper_length_5: ATTAC
+taxonomy_9: ''
+thickness: 14
+type: part
+url_chat: ''
+width: 5

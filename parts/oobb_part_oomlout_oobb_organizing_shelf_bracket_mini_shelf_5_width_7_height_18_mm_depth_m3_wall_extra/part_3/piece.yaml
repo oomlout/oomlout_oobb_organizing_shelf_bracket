@@ -1,0 +1,19 @@
+parent: oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra
+index: 3
+role: shelf
+name: Printed shelf
+folder: part_3
+step: 1
+links:
+  a: https://oom.lt/a/5vvhnx_3
+  bip: https://oom.lt/bip/nothing_rally_wall_endorse_3
+  md5: https://oom.lt/md5/96d62b_3
+  oomp: https://oom.lt/oomp/oobb_part_oomlout_oobb_organizing_shelf_bracket_mini_shelf_5_width_7_height_18_mm_depth_m3_wall_extra_3
+quantity: 1
+plate: 1
+filament: 1
+usage: Print all three pieces in the supplied orientation. Put both outer lips on
+  the bed and keep the four nut slots facing up.
+png_sha256: cd10d91edbd087270f1ed1db58f0aabbfdbc715e8fc98a3ed94c6d1a3f43ddfa
+stl_sha256: 92e3bd133a070bbb06bd3efbc14eebf535b49028cde675214a9377ba2ce95db3
+scad_sha256: 37c4fa373fb97ced1311925e3a857097336de48812cb68bc3183ebd06d219874

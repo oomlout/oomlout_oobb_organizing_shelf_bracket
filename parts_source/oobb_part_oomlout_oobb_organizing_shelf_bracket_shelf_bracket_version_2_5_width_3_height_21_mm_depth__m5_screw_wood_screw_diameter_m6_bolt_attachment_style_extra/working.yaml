@@ -1,0 +1,55 @@
+assembly_details:
+  hardware: {}
+  steps: []
+classification: oobb
+color: shelf_bracket_version_2
+depth: 21
+description_extra: _m5_screw_wood_screw_diameter_m6_bolt_attachment_style_extra
+description_main: 5_width_3_height_21_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 3
+manufacturer: ''
+name: shelf_bracket_version_2
+oobb_details:
+  depth: 21
+  height: 3
+  kind: shelf_bracket_version_2
+  mount: m6
+  printed_pieces:
+  - design: oobb_part_oomlout_oobb_organizing_shelf_bracket_shelf_bracket_version_2_5_width_3_height_21_mm_depth__m5_screw_wood_screw_diameter_m6_bolt_attachment_style_extra
+    index: 1
+    name: M6 rail 5 x 3 / 21 mm / M5 wood wall
+    plate: 1
+    quantity: 1
+    role: bracket
+    slot: 1
+    source: 3dpr
+  wall: m5_screw_wood
+  width: 5
+part_number: ''
+size: oomlout_oobb_organizing_shelf_bracket
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: oomlout_oobb_organizing_shelf_bracket
+taxonomy_4: shelf_bracket_version_2
+taxonomy_5: 5_width
+taxonomy_6: 3_height
+taxonomy_7: 21_mm_depth
+taxonomy_8: _m5_screw_wood_screw_diameter_m6_bolt_attachment_style_extra
+taxonomy_9: ''
+thickness: 21
+type: part
+width: 5
