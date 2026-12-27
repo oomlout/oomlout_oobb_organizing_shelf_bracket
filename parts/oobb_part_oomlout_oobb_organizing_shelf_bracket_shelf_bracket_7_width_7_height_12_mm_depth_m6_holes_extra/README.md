@@ -1,6 +1,8 @@
 # Original grid bracket 7 x 7 x 12 mm
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

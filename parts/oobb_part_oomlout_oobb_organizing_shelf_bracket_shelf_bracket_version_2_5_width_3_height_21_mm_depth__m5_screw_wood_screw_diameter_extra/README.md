@@ -1,6 +1,8 @@
 # Underside 5 x 3 / 21 mm / M5 wood wall
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 
